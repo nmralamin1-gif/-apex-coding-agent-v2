@@ -1,0 +1,31 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+*.db
+*.db-wal
+*.db-shm
+*.sqlite3
+logs/*
+!logs/.gitkeep
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+
+# Sensitive files and local data
+.env.*
+!.env.example
+api_token
+*.pem
+*.key
+*.sqlite
+*.sqlite3
+data/
+backups/
+*.zip
+
+# Runtime workspace and generated test projects
+workspace/*
+!workspace/.gitkeep

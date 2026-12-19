@@ -1,0 +1,280 @@
+
+=== DATABASE INITIALIZATION ===
+
+[PASS] DATABASE INITIALIZATION
+
+=== COMPILE ===
+
+[PASS] COMPILE
+
+=== UNIT TESTS ===
+test_approval_bound_to_arguments (test_approval.ApprovalTests.test_approval_bound_to_arguments) ... ok
+test_approval_bound_to_task (test_approval.ApprovalTests.test_approval_bound_to_task) ... ok
+test_approval_cannot_be_reused (test_approval.ApprovalTests.test_approval_cannot_be_reused) ... ok
+test_approved_write_executes (test_approval.ApprovalTests.test_approved_write_executes) ... ok
+test_missing_task_id_rejected (test_approval.ApprovalTests.test_missing_task_id_rejected) ... ok
+test_numeric_bounds (test_approval.ApprovalTests.test_numeric_bounds) ... ok
+test_read_does_not_require_approval (test_approval.ApprovalTests.test_read_does_not_require_approval) ... ok
+test_unknown_permission_rejected (test_approval.ApprovalTests.test_unknown_permission_rejected) ... ok
+test_write_requires_approval (test_approval.ApprovalTests.test_write_requires_approval) ... ok
+test_language_detection (test_code_intelligence.CodeIntelligenceTests.test_language_detection) ... ok
+test_language_statistics (test_code_intelligence.CodeIntelligenceTests.test_language_statistics) ... ok
+test_project_mapper (test_code_intelligence.CodeIntelligenceTests.test_project_mapper) ... ok
+test_scanner_finds_source_files (test_code_intelligence.CodeIntelligenceTests.test_scanner_finds_source_files) ... ok
+test_scanner_ignores_apex_backups (test_code_intelligence.CodeIntelligenceTests.test_scanner_ignores_apex_backups) ... ok
+test_scanner_ignores_venv (test_code_intelligence.CodeIntelligenceTests.test_scanner_ignores_venv) ... ok
+test_scanner_rejects_outside_path (test_code_intelligence.CodeIntelligenceTests.test_scanner_rejects_outside_path) ... ok
+test_symbol_indexer (test_code_intelligence.CodeIntelligenceTests.test_symbol_indexer) ... ok
+test_symbol_indexer_handles_invalid_python (test_code_intelligence.CodeIntelligenceTests.test_symbol_indexer_handles_invalid_python) ... ok
+test_symbol_metadata_async_function (test_code_intelligence.CodeIntelligenceTests.test_symbol_metadata_async_function) ... ok
+test_symbol_metadata_function (test_code_intelligence.CodeIntelligenceTests.test_symbol_metadata_function) ... ok
+test_symbol_metadata_method (test_code_intelligence.CodeIntelligenceTests.test_symbol_metadata_method) ... ok
+test_filter_symbol (test_context_retriever.ContextRetrieverTests.test_filter_symbol) ... ok
+test_missing_symbol_rejected (test_context_retriever.ContextRetrieverTests.test_missing_symbol_rejected) ... ok
+test_non_python_rejected (test_context_retriever.ContextRetrieverTests.test_non_python_rejected) ... ok
+test_retrieve_packed_preserves_source_metadata (test_context_retriever.ContextRetrieverTests.test_retrieve_packed_preserves_source_metadata) ... ok
+test_retrieve_related_file (test_context_retriever.ContextRetrieverTests.test_retrieve_related_file) ... ok
+test_retrieve_target_context (test_context_retriever.ContextRetrieverTests.test_retrieve_target_context) ... ok
+test_total_context_limit (test_context_retriever.ContextRetrieverTests.test_total_context_limit) ... ok
+test_workspace_escape_rejected (test_context_retriever.ContextRetrieverTests.test_workspace_escape_rejected) ... ok
+test_cycle_detection (test_dependency_graph.DependencyGraphTests.test_cycle_detection) ... ok
+test_direct_dependencies (test_dependency_graph.DependencyGraphTests.test_direct_dependencies) ... ok
+test_direct_dependents (test_dependency_graph.DependencyGraphTests.test_direct_dependents) ... ok
+test_graph_summary (test_dependency_graph.DependencyGraphTests.test_graph_summary) ... ok
+test_impact_analysis (test_dependency_graph.DependencyGraphTests.test_impact_analysis) ... ok
+test_transitive_dependencies (test_dependency_graph.DependencyGraphTests.test_transitive_dependencies) ... ok
+test_transitive_dependents (test_dependency_graph.DependencyGraphTests.test_transitive_dependents) ... ok
+test_unknown_target (test_dependency_graph.DependencyGraphTests.test_unknown_target) ... ok
+test_delete_creates_backup (test_file_editing_tools.FileEditingTests.test_delete_creates_backup) ... ok
+test_edit_rejects_stale_hash (test_file_editing_tools.FileEditingTests.test_edit_rejects_stale_hash) ... ok
+test_edit_with_correct_hash (test_file_editing_tools.FileEditingTests.test_edit_with_correct_hash) ... ok
+test_patch_exact_match (test_file_editing_tools.FileEditingTests.test_patch_exact_match) ... ok
+test_patch_rejects_multiple_matches (test_file_editing_tools.FileEditingTests.test_patch_rejects_multiple_matches) ... ok
+test_path_traversal_rejected (test_file_editing_tools.FileEditingTests.test_path_traversal_rejected) ... ok
+test_write_does_not_overwrite (test_file_editing_tools.FileEditingTests.test_write_does_not_overwrite) ... ok
+test_write_new_file (test_file_editing_tools.FileEditingTests.test_write_new_file) ... ok
+test_write_tools_require_approval (test_file_editing_tools.FileEditingTests.test_write_tools_require_approval) ... ok
+test_backup_retention_keeps_latest_twenty (test_file_hardening.FileHardeningTests.test_backup_retention_keeps_latest_twenty) ... ok
+test_backup_symlink_is_rejected (test_file_hardening.FileHardeningTests.test_backup_symlink_is_rejected) ... ok
+test_edit_rejects_binary_file (test_file_hardening.FileHardeningTests.test_edit_rejects_binary_file) ... ok
+test_read_file_returns_sha256 (test_file_hardening.FileHardeningTests.test_read_file_returns_sha256) ... ok
+test_write_never_overwrites_existing_file (test_file_hardening.FileHardeningTests.test_write_never_overwrites_existing_file) ... ok
+test_database_initialization (test_foundation.FoundationTests.test_database_initialization) ... ok
+test_provider_registration (test_foundation.FoundationTests.test_provider_registration) ... ok
+test_provider_router_empty (test_foundation.FoundationTests.test_provider_router_empty) ... ok
+test_required_tables (test_foundation.FoundationTests.test_required_tables) ... ok
+test_external_import_is_unresolved (test_import_mapper.ImportMapperTests.test_external_import_is_unresolved) ... ok
+test_ignores_virtual_environment (test_import_mapper.ImportMapperTests.test_ignores_virtual_environment) ... ok
+test_invalid_python_is_skipped (test_import_mapper.ImportMapperTests.test_invalid_python_is_skipped) ... ok
+test_maps_internal_import (test_import_mapper.ImportMapperTests.test_maps_internal_import) ... ok
+test_maps_relative_import (test_import_mapper.ImportMapperTests.test_maps_relative_import) ... ok
+test_invalid_manifest_reports_error (test_intelligence_phase4b.DependencyAnalyzerTests.test_invalid_manifest_reports_error) ... ok
+test_package_json (test_intelligence_phase4b.DependencyAnalyzerTests.test_package_json) ... ok
+test_pyproject (test_intelligence_phase4b.DependencyAnalyzerTests.test_pyproject) ... ok
+test_requirements (test_intelligence_phase4b.DependencyAnalyzerTests.test_requirements) ... ok
+test_detect_fastapi (test_intelligence_phase4b.FrameworkDetectorTests.test_detect_fastapi) ... ok
+test_no_framework_without_manifest (test_intelligence_phase4b.FrameworkDetectorTests.test_no_framework_without_manifest) ... ok
+test_reject_symlink_manifest (test_intelligence_phase4b.FrameworkDetectorTests.test_reject_symlink_manifest) ... ok
+test_plan_persistence_and_revision (test_memory_planning.MemoryPlanningTests.test_plan_persistence_and_revision) ... ok
+test_project_knowledge_provenance_and_stale (test_memory_planning.MemoryPlanningTests.test_project_knowledge_provenance_and_stale) ... ok
+test_benchmark_metrics (test_new_roadmap_modules.RoadmapModuleTests.test_benchmark_metrics) ... ok
+test_context_packer_budget_and_dedup (test_new_roadmap_modules.RoadmapModuleTests.test_context_packer_budget_and_dedup) ... ok
+test_context_packer_ranks_query (test_new_roadmap_modules.RoadmapModuleTests.test_context_packer_ranks_query) ... ok
+test_planner_criteria_and_dependency_order (test_new_roadmap_modules.RoadmapModuleTests.test_planner_criteria_and_dependency_order) ... ok
+test_planner_flags_destructive (test_new_roadmap_modules.RoadmapModuleTests.test_planner_flags_destructive) ... ok
+test_quality_metrics (test_new_roadmap_modules.RoadmapModuleTests.test_quality_metrics) ... ok
+test_quality_reports_syntax_error (test_new_roadmap_modules.RoadmapModuleTests.test_quality_reports_syntax_error) ... ok
+test_security_checks_https (test_new_roadmap_modules.RoadmapModuleTests.test_security_checks_https) ... ok
+test_security_checks_private_ip (test_new_roadmap_modules.RoadmapModuleTests.test_security_checks_private_ip) ... ok
+test_settings_warn_on_non_loopback (test_new_roadmap_modules.RoadmapModuleTests.test_settings_warn_on_non_loopback) ... ok
+test_workflow_rejects_invalid_transition (test_new_roadmap_modules.RoadmapModuleTests.test_workflow_rejects_invalid_transition) ... ok
+test_workflow_transition (test_new_roadmap_modules.RoadmapModuleTests.test_workflow_transition) ... ok
+test_direct_answer (test_orchestrator.OrchestratorTests.test_direct_answer) ... ok
+test_malformed_tool_arguments_are_returned_to_model_without_execution (test_orchestrator.OrchestratorTests.test_malformed_tool_arguments_are_returned_to_model_without_execution) ... ok
+test_max_iterations (test_orchestrator.OrchestratorTests.test_max_iterations) ... ok
+test_task_not_found (test_orchestrator.OrchestratorTests.test_task_not_found) ... ok
+test_tool_call_cycle (test_orchestrator.OrchestratorTests.test_tool_call_cycle) ... ok
+test_tool_error_is_returned_to_model (test_orchestrator.OrchestratorTests.test_tool_error_is_returned_to_model) ... Tool failed: missing_tool (ToolNotFoundError)
+ok
+test_approval_pauses_then_executes_once (test_orchestrator_resume.OrchestratorResumeTests.test_approval_pauses_then_executes_once) ... ok
+test_multiple_approvals_are_sequential (test_orchestrator_resume.OrchestratorResumeTests.test_multiple_approvals_are_sequential) ... ok
+test_rejection_never_runs_handler (test_orchestrator_resume.OrchestratorResumeTests.test_rejection_never_runs_handler) ... ok
+test_wrong_approval_id_is_rejected (test_orchestrator_resume.OrchestratorResumeTests.test_wrong_approval_id_is_rejected) ... ok
+test_generate (test_provider.ProviderTests.test_generate) ... ok
+test_generate_with_tool_call (test_provider.ProviderTests.test_generate_with_tool_call) ... ok
+test_http_error (test_provider.ProviderTests.test_http_error) ... ok
+test_invalid_base_url (test_provider.ProviderTests.test_invalid_base_url) ... ok
+test_invalid_model (test_provider.ProviderTests.test_invalid_model) ... ok
+test_stream (test_provider.ProviderTests.test_stream) ... ok
+test_duplicate_filter (test_query_parser.QueryParserTests.test_duplicate_filter) ... ok
+test_empty_filter (test_query_parser.QueryParserTests.test_empty_filter) ... ok
+test_empty_query (test_query_parser.QueryParserTests.test_empty_query) ... ok
+test_file_filter (test_query_parser.QueryParserTests.test_file_filter) ... ok
+test_invalid_type (test_query_parser.QueryParserTests.test_invalid_type) ... ok
+test_multiple_filters (test_query_parser.QueryParserTests.test_multiple_filters) ... ok
+test_path_filter (test_query_parser.QueryParserTests.test_path_filter) ... ok
+test_plain_query (test_query_parser.QueryParserTests.test_plain_query) ... ok
+test_quoted_query (test_query_parser.QueryParserTests.test_quoted_query) ... ok
+test_type_filter (test_query_parser.QueryParserTests.test_type_filter) ... ok
+test_approval_consumption_is_bound_to_task_atomically (test_recovery_persistence.RecoveryPersistenceTests.test_approval_consumption_is_bound_to_task_atomically) ... ok
+test_approved_approval_survives_recovery_without_auto_execution (test_recovery_persistence.RecoveryPersistenceTests.test_approved_approval_survives_recovery_without_auto_execution) ... ok
+test_expired_or_invalid_approval_fails_closed (test_recovery_persistence.RecoveryPersistenceTests.test_expired_or_invalid_approval_fails_closed) ... ok
+test_valid_pending_approval_survives_recovery (test_recovery_persistence.RecoveryPersistenceTests.test_valid_pending_approval_survives_recovery) ... ok
+test_approval_journal_and_replay (test_registry_journal.RegistryJournalTests.test_approval_journal_and_replay) ... ok
+test_argument_mismatch_is_blocked (test_registry_journal.RegistryJournalTests.test_argument_mismatch_is_blocked) ... ok
+test_not_configured_is_explicit (test_safe_test_runner.SafeTestRunnerTests.test_not_configured_is_explicit) ... ok
+test_runs_only_allowlisted_unit_suite (test_safe_test_runner.SafeTestRunnerTests.test_runs_only_allowlisted_unit_suite) ... ok
+test_build_index (test_semantic_index.SemanticIndexTests.test_build_index) ... ok
+test_empty_query_rejected (test_semantic_index.SemanticIndexTests.test_empty_query_rejected) ... ok
+test_filter_symbol_type (test_semantic_index.SemanticIndexTests.test_filter_symbol_type) ... ok
+test_get_file_symbols (test_semantic_index.SemanticIndexTests.test_get_file_symbols) ... ok
+test_get_symbol (test_semantic_index.SemanticIndexTests.test_get_symbol) ... ok
+test_search_exact_name (test_semantic_index.SemanticIndexTests.test_search_exact_name) ... ok
+test_search_partial_name (test_semantic_index.SemanticIndexTests.test_search_partial_name) ... ok
+test_summary (test_semantic_index.SemanticIndexTests.test_summary) ... ok
+test_combined_filters (test_semantic_query.SemanticQueryTests.test_combined_filters) ... ok
+test_filter_class_type (test_semantic_query.SemanticQueryTests.test_filter_class_type) ... ok
+test_filter_exact_filename (test_semantic_query.SemanticQueryTests.test_filter_exact_filename) ... ok
+test_filter_function_type (test_semantic_query.SemanticQueryTests.test_filter_function_type) ... ok
+test_filter_only_query (test_semantic_query.SemanticQueryTests.test_filter_only_query) ... ok
+test_filter_path_directory_boundary (test_semantic_query.SemanticQueryTests.test_filter_path_directory_boundary) ... ok
+test_limit_is_respected (test_semantic_query.SemanticQueryTests.test_limit_is_respected) ... ok
+test_plain_query_compatibility (test_semantic_query.SemanticQueryTests.test_plain_query_compatibility) ... ok
+test_build_creates_relationship_index (test_semantic_relationship_integration.SemanticRelationshipIntegrationTests.test_build_creates_relationship_index) ... ok
+test_empty_symbol_rejected (test_semantic_relationship_integration.SemanticRelationshipIntegrationTests.test_empty_symbol_rejected) ... ok
+test_filter_relationship_type (test_semantic_relationship_integration.SemanticRelationshipIntegrationTests.test_filter_relationship_type) ... ok
+test_get_incoming_relationships (test_semantic_relationship_integration.SemanticRelationshipIntegrationTests.test_get_incoming_relationships) ... ok
+test_get_outgoing_relationships (test_semantic_relationship_integration.SemanticRelationshipIntegrationTests.test_get_outgoing_relationships) ... ok
+test_invalid_direction_rejected (test_semantic_relationship_integration.SemanticRelationshipIntegrationTests.test_invalid_direction_rejected) ... ok
+test_old_search_api_still_works (test_semantic_relationship_integration.SemanticRelationshipIntegrationTests.test_old_search_api_still_works) ... ok
+test_ambiguous_symbol_is_not_resolved (test_symbol_relationship_analyzer.TestSymbolRelationshipAnalyzer.test_ambiguous_symbol_is_not_resolved) ... ok
+test_calls_and_references_are_separate (test_symbol_relationship_analyzer.TestSymbolRelationshipAnalyzer.test_calls_and_references_are_separate) ... ok
+test_cross_file_call (test_symbol_relationship_analyzer.TestSymbolRelationshipAnalyzer.test_cross_file_call) ... ok
+test_detects_relationships (test_symbol_relationship_analyzer.TestSymbolRelationshipAnalyzer.test_detects_relationships) ... ok
+test_invalid_symbols_argument (test_symbol_relationship_analyzer.TestSymbolRelationshipAnalyzer.test_invalid_symbols_argument) ... ok
+test_missing_source_file (test_symbol_relationship_analyzer.TestSymbolRelationshipAnalyzer.test_missing_source_file) ... ok
+test_nested_class_contains_immediate_parent_only (test_symbol_relationship_analyzer.TestSymbolRelationshipAnalyzer.test_nested_class_contains_immediate_parent_only) ... ok
+test_syntax_error_file (test_symbol_relationship_analyzer.TestSymbolRelationshipAnalyzer.test_syntax_error_file) ... ok
+test_cancel_pending_task (test_task_api.TaskAPITests.test_cancel_pending_task) ... ok
+test_cancel_running_task_rejected (test_task_api.TaskAPITests.test_cancel_running_task_rejected) ... ok
+test_create_task (test_task_api.TaskAPITests.test_create_task) ... ok
+test_create_task_without_provider (test_task_api.TaskAPITests.test_create_task_without_provider) ... ok
+test_get_missing_task (test_task_api.TaskAPITests.test_get_missing_task) ... ok
+test_get_task_events (test_task_api.TaskAPITests.test_get_task_events) ... ok
+test_invalid_token_rejected (test_task_api.TaskAPITests.test_invalid_token_rejected) ... ok
+test_missing_token_rejected (test_task_api.TaskAPITests.test_missing_token_rejected) ... ok
+test_create_task (test_task_state.TaskStateTests.test_create_task) ... ok
+test_invalid_transition (test_task_state.TaskStateTests.test_invalid_transition) ... ok
+test_list_tasks (test_task_state.TaskStateTests.test_list_tasks) ... ok
+test_missing_task (test_task_state.TaskStateTests.test_missing_task) ... ok
+test_recovery (test_task_state.TaskStateTests.test_recovery) ... ok
+test_task_events_recorded (test_task_state.TaskStateTests.test_task_events_recorded) ... ok
+test_terminal_state_cannot_restart (test_task_state.TaskStateTests.test_terminal_state_cannot_restart) ... ok
+test_transition_to_completed (test_task_state.TaskStateTests.test_transition_to_completed) ... ok
+test_transition_to_running (test_task_state.TaskStateTests.test_transition_to_running) ... ok
+test_approval_assignment (test_tool_execution_repository.ToolExecutionRepositoryTests.test_approval_assignment) ... ok
+test_complete_and_prevent_reexecution (test_tool_execution_repository.ToolExecutionRepositoryTests.test_complete_and_prevent_reexecution) ... ok
+test_create_pending (test_tool_execution_repository.ToolExecutionRepositoryTests.test_create_pending) ... ok
+test_idempotent_create (test_tool_execution_repository.ToolExecutionRepositoryTests.test_idempotent_create) ... ok
+test_identity_collision (test_tool_execution_repository.ToolExecutionRepositoryTests.test_identity_collision) ... ok
+test_interruption_blocks_execution (test_tool_execution_repository.ToolExecutionRepositoryTests.test_interruption_blocks_execution) ... ok
+test_list_for_task (test_tool_execution_repository.ToolExecutionRepositoryTests.test_list_for_task) ... ok
+test_rejection_blocks_execution (test_tool_execution_repository.ToolExecutionRepositoryTests.test_rejection_blocks_execution) ... ok
+test_empty_tool_calls (test_tool_parser.ToolParserTests.test_empty_tool_calls) ... ok
+test_invalid_call_id (test_tool_parser.ToolParserTests.test_invalid_call_id) ... ok
+test_invalid_json_becomes_recoverable_tool_error (test_tool_parser.ToolParserTests.test_invalid_json_becomes_recoverable_tool_error) ... ok
+test_missing_function_name (test_tool_parser.ToolParserTests.test_missing_function_name) ... ok
+test_non_list_input (test_tool_parser.ToolParserTests.test_non_list_input) ... ok
+test_non_object_arguments_become_recoverable_tool_error (test_tool_parser.ToolParserTests.test_non_object_arguments_become_recoverable_tool_error) ... ok
+test_non_string_non_object_arguments_become_recoverable_error (test_tool_parser.ToolParserTests.test_non_string_non_object_arguments_become_recoverable_error) ... ok
+test_parse_valid_tool_call (test_tool_parser.ToolParserTests.test_parse_valid_tool_call) ... ok
+test_duplicate_tool (test_tool_registry.ToolRegistryTests.test_duplicate_tool) ... ok
+test_invalid_regex (test_tool_registry.ToolRegistryTests.test_invalid_regex) ... ok
+test_list_files (test_tool_registry.ToolRegistryTests.test_list_files) ... ok
+test_missing_argument (test_tool_registry.ToolRegistryTests.test_missing_argument) ... ok
+test_path_traversal (test_tool_registry.ToolRegistryTests.test_path_traversal) ... ok
+test_read_file (test_tool_registry.ToolRegistryTests.test_read_file) ... ok
+test_read_outside_workspace (test_tool_registry.ToolRegistryTests.test_read_outside_workspace) ... ok
+test_registered_tools (test_tool_registry.ToolRegistryTests.test_registered_tools) ... ok
+test_search_files (test_tool_registry.ToolRegistryTests.test_search_files) ... ok
+test_sync_handler_does_not_block_event_loop (test_tool_registry.ToolRegistryTests.test_sync_handler_does_not_block_event_loop) ... ok
+test_unknown_argument (test_tool_registry.ToolRegistryTests.test_unknown_argument) ... ok
+test_unknown_tool (test_tool_registry.ToolRegistryTests.test_unknown_tool) ... ok
+
+----------------------------------------------------------------------
+Ran 191 tests in 1.884s
+
+OK
+
+[PASS] UNIT TESTS
+
+=== INTEGRATION TESTS ===
+test_ui_and_plan_api (test_api_lifecycle.APILifecycleTests.test_ui_and_plan_api) ... {"timestamp": "2026-12-19T02:19:19.616948+00:00", "level": "INFO", "logger": "apex.api", "message": "Startup recovery completed: 2 tasks marked for recovery"}
+{"timestamp": "2026-12-19T02:19:19.617271+00:00", "level": "INFO", "logger": "apex.api", "message": "Apex startup completed"}
+{"timestamp": "2026-12-19T02:19:19.620663+00:00", "level": "INFO", "logger": "httpx", "message": "HTTP Request: GET http://testserver/ui \"HTTP/1.1 200 OK\""}
+{"timestamp": "2026-12-19T02:19:19.622111+00:00", "level": "INFO", "logger": "httpx", "message": "HTTP Request: POST http://testserver/api/plans \"HTTP/1.1 401 Unauthorized\""}
+{"timestamp": "2026-12-19T02:19:19.626648+00:00", "level": "INFO", "logger": "httpx", "message": "HTTP Request: POST http://testserver/api/plans \"HTTP/1.1 200 OK\""}
+{"timestamp": "2026-12-19T02:19:19.628237+00:00", "level": "INFO", "logger": "httpx", "message": "HTTP Request: GET http://testserver/api/plans/dc72b767-e900-498c-af8d-785d330ea9b8 \"HTTP/1.1 200 OK\""}
+{"timestamp": "2026-12-19T02:19:19.632328+00:00", "level": "INFO", "logger": "httpx", "message": "HTTP Request: POST http://testserver/api/projects/analyze \"HTTP/1.1 200 OK\""}
+{"timestamp": "2026-12-19T02:19:19.632761+00:00", "level": "INFO", "logger": "apex.api", "message": "Apex shutdown completed"}
+ok
+test_multi_file_project_analysis_and_cache (test_project_analysis.ProjectAnalysisIntegrationTests.test_multi_file_project_analysis_and_cache) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.039s
+
+OK
+
+[PASS] INTEGRATION TESTS
+
+=== SECURITY TESTS ===
+test_test_runner_rejects_arbitrary_target (test_boundaries.SecurityBoundaryTests.test_test_runner_rejects_arbitrary_target) ... ok
+test_workspace_rejects_absolute_path (test_boundaries.SecurityBoundaryTests.test_workspace_rejects_absolute_path) ... ok
+test_workspace_rejects_parent_traversal (test_boundaries.SecurityBoundaryTests.test_workspace_rejects_parent_traversal) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.002s
+
+OK
+
+[PASS] SECURITY TESTS
+
+=== BENCHMARKS TESTS ===
+test_benchmark_returns_distribution (test_benchmark_smoke.BenchmarkSmokeTests.test_benchmark_returns_distribution) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK
+
+[PASS] BENCHMARKS TESTS
+
+=== MODULE IMPORTS ===
+[PASS] apex.core.config
+[PASS] apex.core.orchestrator
+[PASS] apex.providers.router
+[PASS] apex.execution.factory
+[PASS] apex.execution.file_editing_tools
+[PASS] apex.intelligence.project_scanner
+[PASS] apex.intelligence.context_packer
+[PASS] apex.intelligence.code_quality
+[PASS] apex.intelligence.project_analyzer
+[PASS] apex.core.planning
+[PASS] apex.core.coding_workflow
+[PASS] apex.memory.knowledge
+[PASS] apex.memory.plan_repository
+[PASS] apex.verification.test_runner
+[PASS] apex.verification.security_checks
+[PASS] apex.intelligence.symbol_indexer
+[PASS] apex.intelligence.context_retriever
+[PASS] apex.intelligence.dependency_graph
+[PASS] apex.intelligence.impact_analyzer
+[PASS] apex.intelligence.semantic_index
+[PASS] apex.intelligence.symbol_relationship_analyzer
+[PASS] apex.api.server
+
+=== FINAL SUMMARY ===
+PASS: 7
+FAIL: 0
+NOT CONFIGURED: 0
+OVERALL: ALL CHECKS PASSED

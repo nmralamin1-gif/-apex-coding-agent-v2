@@ -1,0 +1,15 @@
+Apex Coding Agent 2.0 — validation result
+Environment: audit container, Python 3.13
+Command: python tools/validate.py
+
+Unit tests: 187 PASS
+Integration tests: 2 PASS
+Security tests: 3 PASS
+Benchmark smoke tests: 1 PASS
+Compile: PASS
+Configured module imports: PASS
+Overall: ALL CHECKS PASSED
+
+Total tests: 193 PASS, 0 FAIL.
+
+This result does not certify runtime performance or compatibility on the target Android/Termux device. See ROADMAP_STATUS.md for limitations and remaining production work.
